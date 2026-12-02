@@ -1,69 +1,26 @@
-# 👋 Hi, I'm Md. Zonaet Hossain Munna
+### Hi, I'm Zonaet 👋
 
-🚀 A **passionate software engineer** dedicated to building modern, performant, and user-focused applications across web, mobile, and blockchain platforms. I thrive on solving problems with code and crafting seamless digital experiences.
+**Full-stack Software Engineer**: backend, web, mobile and Smart-TV apps.
+I build complete products, from the API and database to apps on phones and TVs.
 
----
+- 🎬 At **Softimist** I build **Playmist**, a multi-tenant OTT streaming platform: a **Rust** API (axum), **Go** services for content sync and DRM, and apps for web, iOS, Android, Apple TV, Android TV, Samsung, LG and Roku.
+- 🎓 I also work on **Edushade**, a white-label LMS: **Go** microservices, and I lead the **React Native** app.
+- 🌍 Live products I work on: [Ullash](https://ullash.live) · [Ayna](https://web.aynaott.com) · [Ghuri](https://www.ghuri.tv)
+- 🔐 Before that: Web3 (Solana launchpad, crypto wallets) and Telegram Mini Apps at NexusLab.
 
-## 💼 About Me
+#### Tech
+**Backend:** Go · Rust · Node.js · Laravel · PostgreSQL · Redis · MongoDB
+**Apps:** TypeScript · React · Next.js · React Native · Expo · react-native-tvos · LightningJS · Roku
+**DevOps:** Docker · Caddy · GitHub Actions · Terraform
 
-- 🧑‍💻 Full-Stack Developer — Frontend heavy, but I love backend logic and system design too.
-- 📱 Mobile Developer — Building cross-platform apps using **React Native** & **Expo**.
-- 🌐 Blockchain Explorer — Working with smart contracts, DApps, and web3 tools.
-- 🤖 AI Integrator — Experimenting with **LLMs**, AI agents, and intelligent UIs.
-- 🧠 Lifelong Learner — Always exploring new tools, trends, and best practices.
+#### Featured projects
+| Project | What |
+|---|---|
+| [ecommerce-tg-bot](https://github.com/zonaetmunna/ecommerce-tg-bot) | Telegram Mini App store paid with TON. Bot, admin, API, CI/CD |
+| [b2-tap-to-earn](https://github.com/zonaetmunna/b2-tap-to-earn) | Telegram tap-to-earn game. Server-side anti-cheat, Redis leaderboards |
+| [qr-code-fishing-research](https://github.com/zonaetmunna/qr-code-fishing-research) | ML phishing detector for QR codes (91.2% accuracy), FastAPI + web + mobile |
+| [education_platform_gin](https://github.com/zonaetmunna/education_platform_gin) | Education platform backend in Go (Gin, GORM, PostgreSQL) |
+| [frontend-dev-toolkit](https://github.com/zonaetmunna/frontend-dev-toolkit) | Chrome extension with 21 developer tools |
+| [expo-players](https://github.com/zonaetmunna/expo-players) | Video player playground in Expo (expo-video, react-native-video) |
 
----
-
-## 🔧 Tech Stack
-
-### Frontend
-`React` • `Next.js` • `Tailwind CSS` • `TypeScript` • `Shadcn/ui` • `Framer Motion`
-
-### Backend
-`Node.js` • `Express` • `Prisma` • `MongoDB` • `PostgreSQL` • `REST & GraphQL APIs`
-
-### Mobile
-`React Native` • `Expo` • `Native Base` • `EAS Build` • `App Store & Play Store`
-
-### Blockchain
-`Solidity` • `Thirdweb` • `Ether.js` • `Hardhat` • `Moralis` • `Smart Contract UI`
-
-### AI & Tools
-`OpenAI API` • `LangChain` • `VectorDBs` • `Pinecone` • `LLM Agents` • `Whisper` • `RAG`
-
-### DevOps & Misc
-`GitHub Actions` • `Docker` • `Vercel` • `Netlify` • `Figma` • `Zod` • `tRPC` • `TanStack Query`
-
----
-
-## 📈 Current Focus
-
-- 🔭 Building **AI-integrated platforms** and modern full-stack apps
-- 📲 Developing clean, performant **React Native apps**
-- 🌍 Exploring **decentralized technologies** and full ownership software
-- ⚙️ Writing scalable, modular, and type-safe codebases
-
----
-
-## 🛠 Projects & Experiments
-
-You’ll find:
-- ✨ AI-powered tools and SaaS starters
-- 🎮 Game apps and interactive experiences
-- 💳 Payment-integrated mobile apps
-- 🧩 Developer utilities, templates, and UI kits
-
----
-
-## 📫 Let's Connect
-
-- Portfolio: [https://zonaetmunna.dev](https://zonaetmunna.dev)
-- Twitter/X: [@zonaetmunna](https://twitter.com/zonaetmunna)
-- LinkedIn: [linkedin.com/in/zonaetmunna](https://www.linkedin.com/in/zonaetmunna)
-
----
-
-> 💡 *"Code is the tool. Vision is the driver. Learning is the fuel."*
-
----
-
+📫 [LinkedIn](https://www.linkedin.com/in/md-zonaet-hossain-munna-22b909216/) · zonaet.hossain.munna@gmail.com
